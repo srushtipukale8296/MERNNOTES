@@ -1,0 +1,90 @@
+/* id selector */
+#special{
+    color:crimson;
+    background-color: aqua;
+    font-size: 30px;
+}
+/* class */
+.Rahul{
+    color: blueviolet;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+/* attribute */
+a[ href="http://google.com"]{
+    font-size: 50px;
+    color: chocolate;
+}
+
+/* universal */
+/* *{
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+    border: 2px solid beige;
+} */
+
+/* combinator */
+/* Descendant */
+
+/* div h3{
+    font-size: 30px;
+    color: blue;
+
+} */
+
+/* way */
+div section article h3{
+
+    font-size: 40px;
+    color: red;
+}
+
+/* pseudo class */
+/* hover */
+.box{
+    width:200px;
+    height:200px;
+    background-color: aqua;
+    border:2px solid black;
+}
+
+/* .box:hover{
+    background-color: blueviolet;
+    border: 10px solid red;
+    width:100px;
+    height:100px;
+} */
+
+/* active */
+.box:active{
+    background-color: blueviolet;
+    border: 10px solid red;
+    width: 100px;
+    height: 100px;
+}
+
+/* focus */
+input[type="text"]{
+    background-color: rgb(23, 236, 94);
+    font-size: 50px;
+}
+input[type="text"]:focus{
+    background-color: red;
+}
+
+.container{
+    width:250px;
+    height:250px;
+    /* background-color: rgb(255, 150, 180); */
+    /* background-color: rgb(155, 31, 22); */
+    /* background-color: #2faf22;*/
+    background-color: rgba(200,255,100,0.3);
+}
+
+
+
+
+
+
